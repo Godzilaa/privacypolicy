@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FillFlow – Privacy Policy</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; }
+    p, li { font-size: 0.95rem; color: #333; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>FillFlow – Privacy Policy</h1>
+  <p><strong>Last updated:</strong> March 2026</p>
+
+  <p>FillFlow ("the Extension") is a Chrome extension that autofills checkout and registration forms using profiles you create. This policy explains what data the Extension handles and how.</p>
+
+  <h2>Data We Collect</h2>
+  <p>The Extension stores the following data <strong>locally on your device</strong> using Chrome's <code>chrome.storage.local</code> API:</p>
+  <ul>
+    <li>Profile information you enter: name, email, phone number, address, LinkedIn URL, and a short bio.</li>
+    <li>Custom question-and-answer pairs you define.</li>
+    <li>Coupon codes saved per website domain.</li>
+    <li>Your OpenRouter API key (if you choose to enable AI features).</li>
+  </ul>
+  <p>This data never leaves your device except as described below.</p>
+
+  <h2>Data Sent to Third Parties</h2>
+  <p>If you choose to use the AI autofill feature and provide an OpenRouter API key, the Extension will send the following to <a href="https://openrouter.ai" target="_blank">OpenRouter</a>:</p>
+  <ul>
+    <li>The text of unmatched form questions found on the page.</li>
+    <li>Your bio (if provided).</li>
+    <li>Publicly visible page metadata (title, description) for context.</li>
+  </ul>
+  <p>This is used solely to generate answers to custom form questions. Refer to <a href="https://openrouter.ai/privacy" target="_blank">OpenRouter's Privacy Policy</a> for how they handle this data.</p>
+  <p>The Extension does <strong>not</strong> send any data to the developer or any other third party.</p>
+
+  <h2>Data Storage</h2>
+  <p>All profile data is stored locally in your browser using <code>chrome.storage.local</code>. It is not synced to the cloud, not shared, and not transmitted to any server by the Extension itself.</p>
+
+  <h2>Data Deletion</h2>
+  <p>You can delete all stored data at any time by removing your profiles within the Extension, or by uninstalling the Extension from Chrome.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>storage</strong> – to save your profiles and settings locally.</li>
+    <li><strong>activeTab</strong> – to detect and fill form fields on the page you are currently viewing.</li>
+    <li><strong>scripting</strong> – to inject the autofill script into the active tab when you click Fill.</li>
+    <li><strong>host_permissions (all URLs)</strong> – to allow the autofill content script to run on any website where you open a checkout or registration form.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this policy, contact: <a href="mailto:pratikvpatil17@gmail.com">pratikvpatil17@gmail.com</a></p>
+</body>
+</html>
